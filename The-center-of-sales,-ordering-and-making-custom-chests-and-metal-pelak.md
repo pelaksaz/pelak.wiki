@@ -1,0 +1,8 @@
+In the Keresh method, the artists spread the composite plaque with a small and sometimes used brush on the stone or metal, which does not indicate any predetermined order. They either apply gum arabic with a brush on the spots that should remain white to protect the desired surface. Then, the designed parts are partially filled by pouring and sprinkling black ink or colored inks.
+
+What is obtained is the texture of the chest or color spots that are partially filled by sprinkling black ink or colored inks. What is obtained is the same texture or spots that are formed by spraying side by side, sometimes in a dense and dense form, sometimes in a scattered, but completely accidental way. These particles also usually resemble resin powder grains [بج سینه](https://pelaksaz.com/on-the-chest/) .
+
+In fact, this movement was derived from the method that was created in the 19th century by the French artist, Toles Lautrec. Using a worn-out brush, he spreads the Ren mass in parts of the field of his work, which causes the formation of colored spots and random fine and coarse textures, which are scattered in all directions, on the stone [پلاک فلزی](https://pelaksaz.com/metal-plate/).
+
+Also, by using an old brush and throwing paint on parts of his work, he presents a new atmosphere that was definitely not mentioned before in the art of painting, especially engraving and lithography. After Lautrec, we see this kind of view in the works of artists such as Marc Chagall and others.
+It should be mentioned that the foundations of the formation of the metal plate of the scene in the romantic style are formed with the criticism and support of William Semple, an English critic, from Japanese prints [بج کت ](https://pelaksaz.com/coat-badge/)
